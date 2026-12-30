@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Bagus Nur Andiansyah
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope and third-party notices
+
+The MIT License above applies to the Typst source code, templates, tests, and
+README in this package.
+
+The CSL file at
+assets/citation-style/universitas-gadjah-mada-doctor-of-pharmaceutical-sciences.csl
+is licensed under Creative Commons Attribution-ShareAlike 3.0:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Original style: "Universitas Gadjah Mada - Doctor of Pharmaceutical Sciences
+(Bahasa Indonesia)" by Arifin Santoso,
+http://www.zotero.org/styles/universitas-gadjah-mada-doctor-of-pharmaceutical-sciences
+
+This copy is a modified version. The modification changes Indonesian locale
+terms in the style's inline locale (notably `and` to `dan` and `et-al` to
+`dkk.`). The rest of the style is unchanged.
+
+The image files at assets/sampul.png, assets/judul.png, and assets/logo-itk.png
+are derived from Institut Teknologi Kalimantan guidance materials and are not
+covered by the MIT License. Confirm permission from ITK before redistributing
+them, or replace them with your own assets.
