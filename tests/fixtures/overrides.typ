@@ -1,4 +1,4 @@
-#import "@local/itk-tugas-akhir:0.2.0": *
+#import "@local/itk-thesis-typst-template:0.1.0": *
 #let data = itk-data((
   pustaka: path("pustaka.bib"),
   gaya-pustaka: path("custom.csl"),

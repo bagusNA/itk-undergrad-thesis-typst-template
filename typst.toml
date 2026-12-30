@@ -1,5 +1,5 @@
 [package]
-name = "itk-tugas-akhir"
+name = "itk-thesis-typst-template"
 version = "0.1.0"
 entrypoint = "lib.typ"
 license = "MIT AND CC-BY-SA-3.0"

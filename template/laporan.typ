@@ -5,7 +5,7 @@
 // requires Lembar Persetujuan in the report, add lembar-persetujuan() after
 // pernyataan-publikasi() and check the roman page numbers.
 
-#import "@local/itk-tugas-akhir:0.2.0": *
+#import "@local/itk-thesis-typst-template:0.1.0": *
 #import "data.typ": data
 
 #let data-laporan = (..data, jenis: "laporan")

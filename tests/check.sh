@@ -8,7 +8,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 PKGROOT="$TMP/packages"
-STAGE="$PKGROOT/local/itk-tugas-akhir/$VERSION"
+STAGE="$PKGROOT/local/itk-thesis-typst-template/$VERSION"
 THESIS="$TMP/thesis"
 mkdir -p "$STAGE"
 
@@ -16,7 +16,7 @@ mkdir -p "$STAGE"
 cp -R "$ROOT/typst.toml" "$ROOT/lib.typ" "$ROOT/src" "$ROOT/assets" \
   "$ROOT/template" "$STAGE/"
 
-typst init --package-path "$PKGROOT" "@local/itk-tugas-akhir:$VERSION" "$THESIS" >/dev/null
+typst init --package-path "$PKGROOT" "@local/itk-thesis-typst-template:$VERSION" "$THESIS" >/dev/null
 for file in proposal.typ laporan.typ data.typ pustaka.bib; do
   test -f "$THESIS/$file" || { echo "missing generated file: $file"; exit 1; }
 done

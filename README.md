@@ -1,4 +1,4 @@
-# ITK Tugas Akhir — Typst package
+# ITK Thesis Typst Template
 
 A reusable Typst 0.15+ package and document template for Institut Teknologi
 Kalimantan (ITK) undergraduate thesis proposals and reports. The package owns
@@ -47,19 +47,19 @@ that belong to a new thesis project.
 
 ## Install as a local package
 
-Place this directory at `<data-dir>/typst/packages/local/itk-tugas-akhir/0.2.0/`.
+Place this directory at `<data-dir>/typst/packages/local/itk-thesis-typst-template/0.1.0/`.
 Run `typst info` to print the exact package path. On macOS, for example:
 
 ```sh
-pkg="$HOME/Library/Application Support/typst/packages/local/itk-tugas-akhir"
+pkg="$HOME/Library/Application Support/typst/packages/local/itk-thesis-typst-template"
 mkdir -p "$pkg"
-ln -sfn "$PWD" "$pkg/0.2.0"
+ln -sfn "$PWD" "$pkg/0.1.0"
 ```
 
 Create a new thesis project from the template:
 
 ```sh
-typst init @local/itk-tugas-akhir:0.2.0 my-thesis
+typst init @local/itk-thesis-typst-template:0.1.0 my-thesis
 cd my-thesis
 typst compile proposal.typ proposal.pdf
 typst compile laporan.typ laporan.pdf
@@ -75,7 +75,7 @@ every project that uses the same version.
 A document imports the API and configures it with `itk-data`:
 
 ```typst
-#import "@local/itk-tugas-akhir:0.2.0": *
+#import "@local/itk-thesis-typst-template:0.1.0": *
 #import "data.typ": data
 
 #show: itk.with(data: data)
@@ -368,9 +368,9 @@ cleared. To test the package without installing it:
 
 ```sh
 stage="$(mktemp -d)"
-mkdir -p "$stage/local/itk-tugas-akhir"
-ln -s "$PWD" "$stage/local/itk-tugas-akhir/0.2.0"
-typst init --package-path "$stage" @local/itk-tugas-akhir:0.2.0 /tmp/my-thesis
+mkdir -p "$stage/local/itk-thesis-typst-template"
+ln -s "$PWD" "$stage/local/itk-thesis-typst-template/0.1.0"
+typst init --package-path "$stage" @local/itk-thesis-typst-template:0.1.0 /tmp/my-thesis
 typst compile --package-path "$stage" /tmp/my-thesis/proposal.typ
 typst compile --package-path "$stage" /tmp/my-thesis/laporan.typ
 ```
@@ -397,7 +397,8 @@ and are explicitly excluded from the MIT grant. Confirm permission for those
 assets, or replace them, before sharing the package externally.
 
 For a Typst Universe release, switch the template imports and package references
-to `@preview/itk-tugas-akhir:<version>` after confirming the package name is
-permitted for the ITK entity, resolve the image rights, add metadata (`authors`,
-`keywords`, `categories = ["thesis"]`), generate a 250 PPI `thumbnail.png`, and
-run `typst-package-check`.
+to `@preview/itk-thesis-typst-template:<version>` after resolving the image
+rights, noting that Typst Universe disallows package names containing "typst",
+so a preview release needs a different name. Add metadata (`authors`, `keywords`,
+`categories = ["thesis"]`), generate a 250 PPI `thumbnail.png`, and run
+`typst-package-check`.

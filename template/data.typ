@@ -4,7 +4,7 @@
 // for your bibliography, CSL style, and signature images; plain strings are
 // resolved inside the package, not this project.
 
-#import "@local/itk-tugas-akhir:0.2.0": itk-data
+#import "@local/itk-thesis-typst-template:0.1.0": itk-data
 
 #let data = itk-data((
   // "proposal" (proposal front matter) or "laporan" (report front matter).

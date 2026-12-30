@@ -3,7 +3,7 @@
 // Replace the placeholder prose, figure, table and bibliography entries with
 // the thesis content. For a report, use laporan.typ instead.
 
-#import "@local/itk-tugas-akhir:0.2.0": *
+#import "@local/itk-thesis-typst-template:0.1.0": *
 #import "data.typ": data
 
 #show: itk.with(data: data)
